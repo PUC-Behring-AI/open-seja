@@ -21,7 +21,7 @@ Append-only cross-iteration learnings. Each subagent reads this file at the star
 - gate: not-installed
 
 ### Step 2 -- reflection-on-action | 2026-10-07 21:37 UTC | Template da camada PKB: as 5 skills de manutencao
-- happened: Copiei as 5 skills (SKILL.md, quickguide e references) do Doutourado para template/pkb/skills/ e generalizei as mencoes a projetos/, Proposta, pegasus, disciplinas e AEWSOME. Verify passou: grep vazio e name: igual a pasta nas 5.
+- happened: Copiei as 5 skills (SKILL.md, quickguide e references) do Doutourado para template/pkb/skills/ e generalizei as mencoes a projetos/, Proposta, pegasus, disciplinas e AWESOME. Verify passou: grep vazio e name: igual a pasta nas 5.
 - deviated: Troquei travessoes e aspas tipograficas por -- e aspas retas (regra do harness). Copiei tambem as pastas references/ de weekly-review e compress, que o passo nao citava.
 - less-sure: Se as frases generalizadas ('projetos do seu arquivo') bastam para as skills funcionarem em arquivo sem pasta de projetos; nao rodei as skills.
 - gate: not-installed
